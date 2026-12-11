@@ -14,7 +14,7 @@ A fully responsive, mobile-first collapsible sidebar built from scratch using HT
 - Vanilla JavaScript (DOM Manipulation, Event Listeners)
 
 ## Live Demo
-https://markocira42-cmd.github.io/elevvo-sidebar/
+https://markocira.github.io/elevvo-sidebar/
 
 
 ## Screenshots
